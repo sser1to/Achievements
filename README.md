@@ -83,3 +83,9 @@
 <img width="1123" height="793" alt="file-001" src="https://github.com/user-attachments/assets/ab411496-bd85-4eb9-9a7e-ebf898a3cf75" />
 
 ---
+
+### Сертификат участника в хакатоне PostCode Challenge 2.0 от Почтатеха
+
+<img width="1698" height="1200" alt="certificate-Хакатон-PostCode-Challenge-от-Почтатеха-2-0" src="https://github.com/user-attachments/assets/5eacb6be-961c-4ce5-8bd2-c9fa23b4985b" />
+
+---
