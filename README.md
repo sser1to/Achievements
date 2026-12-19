@@ -6,6 +6,12 @@
 
 ---
 
+### Сертификат за 1 место в хакатоне "Уральский вайбкод" от Сбера
+
+<img width="2685" height="3483" alt="IMG_20261219_151406" src="https://github.com/user-attachments/assets/beff7d52-b65c-47d1-b933-cf2057b63e65" />
+
+<img width="1280" height="960" alt="IMG_20261219_131637_478" src="https://github.com/user-attachments/assets/e14bb9c8-e9f2-4fce-a5ef-19b312ffc4f8" />
+
 ### Диплом за 1 место в хакатоне "РадиоХак 2.0" от Союза студентов ИРИТ-РТФ (разработка MVP-сервиса централизованной системы).
 
 ![IMG20251011150812](https://github.com/user-attachments/assets/115615fa-a96f-4469-b257-ed72bb8bfd2b)
